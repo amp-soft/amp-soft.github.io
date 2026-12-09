@@ -230,7 +230,7 @@ const footer = {
     },
     {
       name: 'Gemma',
-      url: 'https://ai.google.dev/gemma/docs/core',
+      url: 'https://gemma.ai/',
     },
     {
       name: 'Hugging Face',
